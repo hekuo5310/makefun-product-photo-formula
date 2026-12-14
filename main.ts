@@ -15,7 +15,7 @@ const parts = [
   'sharp glaze detail, subtle reflection, premium e-commerce style, no hands,',
   "no props, no watermark.'",
 ];
-const entry = parts.join(' ');
+const entry = parts.join(' ').trim();
 
 if ([...entry].length > 780) {
   throw new Error('entry exceeds the 780 character cap');
